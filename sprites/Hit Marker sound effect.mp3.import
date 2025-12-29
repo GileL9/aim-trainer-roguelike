@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6spafbmpqgik"
+path="res://.godot/imported/Hit Marker sound effect.mp3-547912c21e66ddbc6077c36b9fc4871b.mp3str"
+
+[deps]
+
+source_file="res://sprites/Hit Marker sound effect.mp3"
+dest_files=["res://.godot/imported/Hit Marker sound effect.mp3-547912c21e66ddbc6077c36b9fc4871b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
